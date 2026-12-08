@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Qarib — galeri foto/video bersama untuk keluarga dan komunitas, tersimpan langsung di Google Drive Anda sendiri." />
+  <title>Qarib — Galeri Keluarga di Google Drive Anda</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #0f766e;
+      --accent-fg: #ffffff;
+      --border: #e2e8f0;
+      --card: #f4f8f7;
+      --maxw: 860px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1416;
+        --fg: #eaf0f0;
+        --muted: #9aa8a8;
+        --accent: #2dd4bf;
+        --accent-fg: #0f1416;
+        --border: #223035;
+        --card: #162024;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; font-size: 16px;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .brand { font-size: 1.3rem; font-weight: 800; color: var(--accent); }
+    .hero { padding: 40px 0 12px; }
+    h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; }
+    h2 { font-size: 1.2rem; margin: 36px 0 10px; color: var(--accent); }
+    .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 20px; }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-block; background: var(--accent); color: var(--accent-fg);
+      padding: 10px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; margin: 4px 8px 4px 0;
+    }
+    .btn.alt { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; }
+    .card h3 { margin: 0 0 4px; font-size: 1rem; }
+    .card p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .lang-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+    .lang-toggle button { border: 0; background: transparent; color: var(--muted); padding: 7px 16px; font-size: 0.9rem; cursor: pointer; font-weight: 600; }
+    .lang-toggle button.active { background: var(--accent); color: var(--accent-fg); }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 16px; color: var(--muted); font-size: 0.9rem; }
+    footer a { margin-right: 14px; }
+    code { background: var(--card); padding: 1px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Qarib</div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== BAHASA INDONESIA ===================== -->
+    <main data-lang="id" class="visible">
+      <div class="hero">
+        <h1>Galeri foto &amp; video keluarga, tersimpan di Google Drive Anda sendiri</h1>
+        <p class="lead">Qarib adalah aplikasi galeri bersama dan pengelola file untuk keluarga, komunitas, dan grup. Tanpa server penyimpanan kami: semua file tetap di Google Drive Anda.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.devq.qarib_family_drive" target="_blank" rel="noopener">Unduh di Google Play</a>
+        <a class="btn alt" href="https://devq.my.id/qarib-privacy-policy/">Kebijakan Privasi</a>
+      </div>
+
+      <h2>Fitur Utama</h2>
+      <div class="grid">
+        <div class="card"><h3>Space Bersama</h3><p>Buat atau gabung ke folder bersama, undang anggota lewat QR Code dengan peran Owner, Admin, Read &amp; Write, atau Read Only.</p></div>
+        <div class="card"><h3>Galeri Foto &amp; Video</h3><p>Lihat, unggah, dan kelola foto serta video dalam album dengan tampilan galeri yang cepat.</p></div>
+        <div class="card"><h3>Pengelola File</h3><p>Simpan dokumen dan file lain, pindahkan, ganti nama, dan kelola Trash langsung dari aplikasi.</p></div>
+        <div class="card"><h3>App Lock</h3><p>Kunci aplikasi dengan biometrik atau PIN perangkat. Data biometrik tidak pernah diakses Qarib.</p></div>
+        <div class="card"><h3>Notifikasi Space</h3><p>Anggota mendapat kabar saat ada media baru diunggah ke Space yang sama.</p></div>
+        <div class="card"><h3>Qarib Pro</h3><p>Bebas iklan dan fitur tambahan seperti Available Offline (Tahunan / Lifetime).</p></div>
+      </div>
+
+      <h2>Bagaimana Qarib Menggunakan Data Google Anda</h2>
+      <ul>
+        <li>Qarib masuk dengan Google Sign-In dan memakai Google Drive API langsung dari perangkat Anda.</li>
+        <li>Aplikasi hanya beroperasi pada folder Space Qarib yang Anda buat atau ikuti, dan tidak memindai file Drive Anda yang lain.</li>
+        <li>Izin Drive diperlukan agar anggota dengan akun Google berbeda dapat berkolaborasi di folder Space yang sama.</li>
+        <li>Kami tidak dapat melihat file Anda, tidak menjual data, dan tidak memakainya untuk iklan atau pelatihan AI.</li>
+      </ul>
+      <p>Penjelasan lengkap ada di <a href="https://devq.my.id/qarib-privacy-policy/">Kebijakan Privasi</a> dan <a href="https://devq.my.id/qarib-terms-of-service/">Syarat &amp; Ketentuan</a>. Penggunaan data dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk persyaratan Limited Use.</p>
+
+      <h2>Kontak</h2>
+      <p>Pertanyaan atau bantuan: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </main>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <main data-lang="en">
+      <div class="hero">
+        <h1>Your family photo &amp; video gallery, stored in your own Google Drive</h1>
+        <p class="lead">Qarib is a shared gallery and file explorer for families, communities, and groups. No storage servers on our side: all files stay in your Google Drive.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.devq.qarib_family_drive" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="btn alt" href="https://devq.my.id/qarib-privacy-policy/">Privacy Policy</a>
+      </div>
+
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Shared Spaces</h3><p>Create or join shared folders and invite members via QR code with Owner, Admin, Read &amp; Write, or Read Only roles.</p></div>
+        <div class="card"><h3>Photo &amp; Video Gallery</h3><p>Browse, upload, and organize photos and videos in albums with a fast gallery view.</p></div>
+        <div class="card"><h3>File Explorer</h3><p>Store documents and other files, move, rename, and manage Trash right from the app.</p></div>
+        <div class="card"><h3>App Lock</h3><p>Lock the app with device biometrics or PIN. Qarib never accesses your biometric data.</p></div>
+        <div class="card"><h3>Space Notifications</h3><p>Members get notified when new media is uploaded to the same Space.</p></div>
+        <div class="card"><h3>Qarib Pro</h3><p>Ad-free experience and extras like Available Offline (Yearly / Lifetime).</p></div>
+      </div>
+
+      <h2>How Qarib Uses Your Google Data</h2>
+      <ul>
+        <li>Qarib uses Google Sign-In and calls the Google Drive API directly from your device.</li>
+        <li>The app only operates inside the Qarib Space folders you create or join and never scans your other Drive files.</li>
+        <li>Drive access is required so members with different Google accounts can collaborate in the same Space folder.</li>
+        <li>We cannot see your files, never sell data, and never use it for advertising or AI training.</li>
+      </ul>
+      <p>Full details are in the <a href="https://devq.my.id/qarib-privacy-policy/">Privacy Policy</a> and <a href="https://devq.my.id/qarib-terms-of-service/">Terms of Service</a>. Qarib's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Contact</h2>
+      <p>Questions or support: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </main>
+
+    <footer>
+      <p data-lang="id" class="visible"><a href="https://devq.my.id/qarib-privacy-policy/">Kebijakan Privasi</a><a href="https://devq.my.id/qarib-terms-of-service/">Syarat &amp; Ketentuan</a></p>
+      <p data-lang="en"><a href="https://devq.my.id/qarib-privacy-policy/">Privacy Policy</a><a href="https://devq.my.id/qarib-terms-of-service/">Terms of Service</a></p>
+      <p>&copy; 2026 devQ · Qarib (<code>com.devq.qarib_family_drive</code>)</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.title = lang === 'en'
+        ? 'Qarib — Family Gallery on Your Own Google Drive'
+        : 'Qarib — Galeri Keluarga di Google Drive Anda';
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'id') {
+        setLang(q);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('id')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
